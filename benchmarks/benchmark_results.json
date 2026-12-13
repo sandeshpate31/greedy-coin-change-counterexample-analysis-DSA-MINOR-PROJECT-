@@ -1,0 +1,90 @@
+[
+  {
+    "amount": 10,
+    "greedy_coins": 4,
+    "dp_coins": 3,
+    "greedy_us": 4.87,
+    "dp_us": 20.98,
+    "greedy_ops": 14,
+    "dp_ops": 80,
+    "greedy_mem": 224,
+    "dp_mem": 408
+  },
+  {
+    "amount": 50,
+    "greedy_coins": 4,
+    "dp_coins": 4,
+    "greedy_us": 4.29,
+    "dp_us": 125.34,
+    "greedy_ops": 12,
+    "dp_ops": 389,
+    "greedy_mem": 248,
+    "dp_mem": 1104
+  },
+  {
+    "amount": 100,
+    "greedy_coins": 6,
+    "dp_coins": 6,
+    "greedy_us": 5.08,
+    "dp_us": 312.36,
+    "greedy_ops": 16,
+    "dp_ops": 774,
+    "greedy_mem": 248,
+    "dp_mem": 1952
+  },
+  {
+    "amount": 250,
+    "greedy_coins": 13,
+    "dp_coins": 13,
+    "greedy_us": 4.88,
+    "dp_us": 882.3,
+    "greedy_ops": 14,
+    "dp_ops": 1931,
+    "greedy_mem": 352,
+    "dp_mem": 4480
+  },
+  {
+    "amount": 500,
+    "greedy_coins": 26,
+    "dp_coins": 26,
+    "greedy_us": 5.75,
+    "dp_us": 2309.17,
+    "greedy_ops": 16,
+    "dp_ops": 3860,
+    "greedy_mem": 544,
+    "dp_mem": 8760
+  },
+  {
+    "amount": 1000,
+    "greedy_coins": 51,
+    "dp_coins": 49,
+    "greedy_us": 5.98,
+    "dp_us": 5200.94,
+    "greedy_ops": 16,
+    "dp_ops": 7717,
+    "greedy_mem": 928,
+    "dp_mem": 17112
+  },
+  {
+    "amount": 2500,
+    "greedy_coins": 120,
+    "dp_coins": 120,
+    "greedy_us": 5.62,
+    "dp_us": 14176.42,
+    "greedy_ops": 14,
+    "dp_ops": 19288,
+    "greedy_mem": 2080,
+    "dp_mem": 42280
+  },
+  {
+    "amount": 5000,
+    "greedy_coins": 240,
+    "dp_coins": 240,
+    "greedy_us": 7.36,
+    "dp_us": 28422.36,
+    "greedy_ops": 14,
+    "dp_ops": 38574,
+    "greedy_mem": 3976,
+    "dp_mem": 84360
+  }
+]
